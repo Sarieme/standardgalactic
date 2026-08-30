@@ -17,7 +17,7 @@
 [Cistercian Number Laboratory](sample-worksheet.jpg)
 -->
 
-Try the [Cistercian Number Translator](https://standardgalactic.github.io/cistercian.html) and [Worksheet Generator](https://standardgalactic.github.io/generate-worksheet.html). For further information, see [wikipedia](https://en.wikipedia.org/wiki/Cistercian_numerals)
+Try the [Cistercian Number Translator](https://standardgalactic.github.io/cistercian.html) and [Worksheet Generator](https://standardgalactic.github.io/generate-worksheet.html). For further information, see [Wikipedia](https://en.wikipedia.org/wiki/Cistercian_numerals)
  
 [Terminal Simulator](https://standardgalactic.github.io/terminal-simulator)
 
